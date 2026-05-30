@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.7" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.7" />
+    <PackageReference Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="10.0.8" />
+    <PackageReference Include="Scalar.AspNetCore" Version="2.14.11" />
+    <PackageReference Include="Scrutor" Version="7.0.0" />
+    <PackageReference Include="Weasel.Core" Version="8.15.1" />
+    <PackageReference Include="WolverineFx" Version="5.39.0" />
+    <PackageReference Include="WolverineFx.EntityFrameworkCore" Version="5.39.0" />
+    <PackageReference Include="WolverineFx.FluentValidation" Version="5.39.0" />
+    <PackageReference Include="WolverineFx.Http" Version="5.39.0" />
+    <PackageReference Include="WolverineFx.Http.FluentValidation" Version="5.39.0" />
+    <PackageReference Include="WolverineFx.Sqlite" Version="5.39.0" />
+  </ItemGroup>
+
+</Project>

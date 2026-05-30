@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Pinger/Pinger.csproj" Id="9f6cbec4-9daf-429c-8467-6b86d117a336" />
+  <Project Path="PingPong/PingPong.csproj" Id="91564392-4f29-438a-84e3-cbcea8b1731a" />
+  <Project Path="Ponger/Ponger.csproj" Id="e35e8c0c-0d42-4415-bb59-d5e5b0258d54" />
+  <Project Path="WebApplication1/WolverineSqliteApp.csproj" />
+</Solution>
